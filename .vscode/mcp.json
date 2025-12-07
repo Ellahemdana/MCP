@@ -1,0 +1,23 @@
+// Exemple de configuration MCP (commentaire JSONC, ignoré par VS Code)
+// {
+//     "servers": {
+//         "sayhello": {
+//             "type": "stdio",
+//             "command": "uv",
+//             "args": ["run", "main.py"]
+//         }
+//     }
+// }
+
+{
+  "servers": {
+    "conferenceServer": {
+      "type": "stdio",
+      "command": "uv",
+      "args": [
+        "run",
+        "mcp_server.py"
+      ]
+    }
+  }
+}
